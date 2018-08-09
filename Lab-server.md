@@ -1,14 +1,14 @@
 ## The lab server
 
-Our lab's server is called **menota** and is a 20 core machine with 500GB of RAM. You will usually connect via ssh from the internal ISB network. For instance:
+Our lab's server is called **moneta** and is a 20 core machine with 500GB of RAM. You will usually connect via ssh from the internal ISB network. For instance:
 
 ```bash
-ssh user@menota
+ssh user@moneta
 ```
 
 ### Disks and I/O
 
-Menota does not really have its own disk space which is something that you should keep in mind when running any computation there. Most data is stored on dedicated file servers and accessed over the network so usually all I/O will be limited by network speeds (the ISB network is pretty fast so it's not that bad).
+Moneta does not really have its own disk space which is something that you should keep in mind when running any computation there. Most data is stored on dedicated file servers and accessed over the network so usually all I/O will be limited by network speeds (the ISB network is pretty fast, so it's not that bad).
 
 *So here some tips to deal with that:*
 
