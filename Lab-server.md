@@ -10,7 +10,7 @@ ssh user@moneta
 
 Moneta does not really have its own disk space which is something that you should keep in mind when running any computation there. Most data is stored on dedicated file servers and accessed over the network so usually all I/O will be limited by network speeds (the ISB network is pretty fast, so it's not that bad).
 
-*So here some tips to deal with that:*
+**So here some tips to deal with that:**
 
 Move large chunks of data when possible.
 
