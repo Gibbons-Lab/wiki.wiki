@@ -1,13 +1,32 @@
 # Arivale
 
+On the Arivale research machine you have access to 2 images:
+
+**analytics2**
+The [Jupyter](https://jupyter.org) environment currently containing Python 2,
+Python 3 and R environments. Python 2 may be deprecated soon.
+
+**analytics2-rstudio**
+An alternative [Rstudio](https://rstudio.org) environment which is leaner
+and probably more familiar for the R users.
+
+### Contacts
+
+Hood-Price Lab: John Earls
+Gibbons Lab: Christian Diener
+
+## How do I use it?
+
+### The Arivale research server
+
 In order to work with data from Arivale you will need the following:
 
 1. sign the Non-Disclosure Agreement for Arivale
 2. Get a SSH key and user account for the research server from John Earls
 3. Start a research docker container on the server for you
 
-Steps 2 and 3 can be done by almost any member of the Arivale research group
-so let us know if you would like help 😄 
+Steps 3can be performed by almost any member of the Arivale research group
+so let us know if you would like help 😄
 
 ## Connecting to the server
 
@@ -16,7 +35,7 @@ need to install a client on Windows (for instance [Putty](https://www.putty.org/
 
 To connect to the Arivale server you *have to be in the internal ISB network*.
 
-Copy the SSH key you received to the `.ssh` directory in your home directory 
+Copy the SSH key you received to the `.ssh` directory in your home directory
 (`/Users/your_name` on Mac). Now you can connect with ssh by opening a Terminal
 and using:
 
@@ -25,11 +44,11 @@ ssh -i .ssh/YOUR_KEY USER@interactive01.hoodpriceanalytics.com
 ```
 
 `YOUR_KEY` is the file you received (usually `*.arivale`) and `USER` is your username
-for the server.    
+for the server.
 
 ## Getting around the server
 
-All analysis of Arivale data has to happen on the server. Data should never leave the 
+All analysis of Arivale data has to happen on the server. Data should never leave the
 server. How that works is that you will start a docker research container on the
 server which will give you access to Jupyter via your browser. You can then run all
 analyses directly on the server. Get in contact if you need more than the resources
@@ -46,46 +65,182 @@ and this is where your notebooks get saved to in the research container (default
 
 You can change into this directory via the command line using
 
+### Starting up an Analytics environment
+
+By default only a single environment is supported for any single user. See
+below how to request more resources.
+
+First log in to the Arivale research server as described above.
+
+You can start your research environment using the `analytics2` script, which
+is used as summarized as following:
+
 ```bash
-cd /home/cache/libs/docker-research/scripts/notebooks
+> analytics2
+usage: analytics2.py [-h] [--ports PORT_FILE]
+                     {start,stop,restart,logs,config} ...
+
+Manage your analytics image.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --ports PORT_FILE, -p PORT_FILE
+                        a file mapping users to ports
+
+subcommands:
+  See `analytics2 CMD -h` for command specific help.
+
+  {start,stop,restart,logs,config}
+    start               start a new analytics container
+    stop                stop a running analytics container
+    restart             restart a clean analytics container
+    logs                show logs for a running analytics container
+    config              show your configuration
 ```
 
-This folder contains the scripts to start, stop and restart your research notebook. To spin
-up a notebook for the *first time ever* use:
+Thus in order to run a new environment use:
 
 ```bash
-cd /home/cache/libs/docker-research/scripts/notebooks
-./start-analytics.sh
+> analytics2 start
 ```
 
-You can check if everything went fine by running:
+In the same vein use `restart` or `stop` to restart or stop your environment.
+This will persist any files in the standard locations (`/notebooks` in the
+Jupyter environment and `/home/rstudio`, which is default in Rstudio).
+Note that **any files in non-standard locations will be lost this way**.
+So please make sure to backup/download all relevant files before restarting or
+stopping an environment.
+
+### Using the Jupyter environment (`analytics2`)
+
+After starting your environment you can access it from within the
+ISB **internal** network with any browser using
+https://interactive01.hoodpriceanalytics.com:PORT , where `PORT` is the port
+assigned to you (ask us or use `analytics2 config` if you do not know your
+port). You may have to create a security exception for the self-signed
+SSL certificate. The password is `research1`.
+
+You will be presented with a launcher that lets you run notebooks in
+any of the environments or start up a terminal for administrative tasks.
+
+For notebooks only the environments starting with `arivale-` are correctly
+configured and set up so please use those.
+
+**Installing software**
+
+*If you use a package/software regularly consider adding it to the environment
+permanently as described below.*
+
+1. Open a terminal in the launcher
+2. Activate the environment you want to install to. for instance for Python 3
+   use `arivale-py3`:
+
+```bash
+source activate arivale-py3
+```
+The prompt of you terminal will change to reflect the active environment.
+
+3. Install packages with [conda](https://conda.io/en/latest/), for instance
+
+```bash
+conda install tensorflow
+```
+
+### Using the Rstudio environment
+
+After starting your environment you can access it from within the
+ISB **internal** network with any browser using
+https://interactive01.hoodpriceanalytics.com:PORT , where `PORT` is the port
+assigned to you (ask us or use `analytics2 config` if you do not know your
+port). You may have to create a security exception for the self-signed
+SSL certificate. The password is `USERandarivale` where `USER` is your username
+on the server and the username is `rstudio.
+
+Any files in the default directory opened by Rstudio (`/home/rstudio/`) will
+be persisted after deleting the container.
+
+**Installing software**
+
+Use `Tools > Install Packages...`.
+
+## Observing resource usages
+
+All containers are managed by [docker](https://docker.com), which you can use
+to inspect them. For instance to see which containers are running use:
 
 ```bash
 docker ps
 ```
 
-This should show you a list of all running notebooks and there should be one with 
-your name now.
+on the server.
 
-If you ever started a notebook you can **restart** it with:
+To see a list of resource usages on the server:
 
- ```bash
-cd /home/cache/libs/docker-research/scripts/notebooks
-./restart-analytics.sh
+```bash
+docker stats
 ```
 
-There is also a `stop-analytics.sh` in case you don't want to continue 
-working on Arivale data for a while.
+You can exit the resource view with `Ctrl-C`.
 
-Your intermediate data is never lost and always stored in `~/notebooks`.
+## How do I adapt it to my needs?
 
-## Using the Arivale Notebook
+### Requesting software to include
 
-After you have started your container you can access the notebook from 
-*within internal ISB network* by connecting to
+If you use a particular package/software regularly it may be a good idea
+to include it by default as this aids reproducibility. To do so, first request
+read access to the Github repository. You can then request new software
+by a [Pull Request](https://help.github.com/articles/creating-a-pull-request/)
+to either of the following files:
 
-https://interactive01.hoodpriceanalytics.com:PORT
+- `python2.yml`: packages for Python 2
+- `python3.yml`: packages for Python 3
+- `r.yml`: Packages for R in Jupyter
+- `rstudio/packages.txt`: packages for Rstudio
 
-Where `PORT` is the port you received from John (usually a three digit number).
+If you want to request R packages please add them to *both* R package lists.
 
-The default password is `research1`. 
+### Custom startup scripts
+
+The analytics2 script also serves as a Python module that allows you fine-grained
+control over the startup progress. for instance to access the configuration:
+
+```Python3
+from analytics2 import build_config
+
+config = build_config()
+print(config["port"])
+```
+
+Or to start a container with a changed config and a different image:
+
+```Python3
+from analytics2 import build_config, start_container
+
+config = build_config()
+config["port"] = "8123"
+
+start_container(config, "my-analytics2")
+```
+
+## For developers
+
+Code can be found at https://github.com/gibbons-lab/arivale_docker.
+
+The script and package are distributed along with the docker images.
+If you change the script make sure to run the tests before pushing:
+
+```bash
+python -m pytest
+```
+
+in the root directory. This will check if the script still runs. You can
+update releases by running
+
+```bash
+bumpversion {major,minor,patch}
+```
+
+on a clean git branch.
+
+To build the images just run make which will build both images and tag them
+automatically.
