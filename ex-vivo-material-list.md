@@ -2,6 +2,8 @@
 
 [link](https://www.fishersci.com/shop/products/whirl-pak-sterile-filter-bags-lab-blenders-3/0181294#?keyword=B01385)
 
+The 55oz bags have similar measure to the brand bags of the stomacher. Need to be 4mm thick with wire seal and filter.
+
 **deep 96 well plates and seals**
 
 [fisher plates](https://www.fishersci.com/shop/products/abgene-96-square-well-2-2ml-storage-plate-2/p-6075047#)
