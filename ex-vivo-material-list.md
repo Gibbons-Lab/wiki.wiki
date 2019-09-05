@@ -37,7 +37,7 @@ $34 for 25g
 **inulin**
 
 [link](https://www.fishersci.com/shop/products/inulin-10/AAA1842509#?keyword=inulin)
-$25 for 10g
+$25 for 50g
 
 **fluorometric kit tryptophane**
 
