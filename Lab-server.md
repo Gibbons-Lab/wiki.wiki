@@ -1,4 +1,4 @@
-## The lab server
+# The lab server
 
 Our lab's server is called **moneta** and is a 20 core machine with 500GB of RAM. You will usually connect via ssh from the internal ISB network. For instance:
 
@@ -6,18 +6,18 @@ Our lab's server is called **moneta** and is a 20 core machine with 500GB of RAM
 ssh user@moneta
 ```
 
-### Disks and I/O
+## Disks and I/O
 
-Moneta does not really have its own disk space which is something that you should keep in mind when running any computation there. Most data is stored on dedicated file servers and accessed over the network so usually all I/O will be limited by network speeds (the ISB network is pretty fast, so it's not that bad).
+Within ISB most data is stored on dedicated file servers and accessed over the network. So usually all I/O will be limited by network speeds (the ISB network is pretty fast, so it's not that bad). However, especially when running running many threads or processes you can easily saturate network I/O (about 120MB/s max) which in the worst case will lock up moneta for everybody.
 
-**So here some tips to deal with that:**
+### So here some tips to deal with that:
 
-Move large chunks of data when possible.
+**Use the local disk when possible**
 
-If your script/program uses temporary files (Qiime does) this will often fill up all available local disk space and crash (since /tmp resides on the small local disk). You can avoid that by explicitly changing the temp directory (just don't forget to clean up afterwards):
+`moneta` has about 512GB of local disk space available which will be faster than network I/O but is not part of any backup system and basically only exposes `/tmp` for write access. So a good strategy is to copy input data to `tmp`, perform your analysis writing all output to `/tmp`, and then move your final artifacts to the network locations such as `/proj/gibbons`. 
 
-```bash
-export TMPDIR=./my-tmp
-```
+**Use the RAM disk if you need fast I/O and little memory**
 
-Operate from RAM whenever possible. If you program allows you to specify how much memory to use tweak that one to the available RAM.
+If you want even faster file access you can also use the [in-memory filesystem](https://en.wikipedia.org/wiki/Tmpfs). This will store files in RAM which gives extremely fast I/O but will consume the used space in RAM. Thus, if you store 100GB of data on the RAM disk you will have 100GB less of RAM available for your workflow. To store data in the RAM disk simply write to `/dev/shm`. Please, remove all data from the RAM disk as quickly as possible after use. 
+
+If you use `/tmp` or `/dev/shm` please remove data from those locations in a timely manner. Long term storage should still happen in `/proj/gibbons` only as this has fail backs and a backup system set up. *All of the data on `/tmp` and `/dev/shm` will be lost when the server reboots.*
