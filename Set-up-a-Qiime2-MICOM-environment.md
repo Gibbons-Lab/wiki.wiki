@@ -82,3 +82,19 @@ lrwxrwxrwx 1 cdiener gibbons   38 20.04.2020 16:14 carveme_refseq84_species.qza 
 ```
 
 You can now run everything listed in the [official tutorial](https://github.com/micom-dev/q2-micom/blob/master/docs/README.md). Additionally you can also run a jupyter lab instance from within the q2-micom environment to get access via your browser. See [[Running Jupyter Lab]] on how to do that.
+
+## Updating q2-micom or MICOM
+
+You can update q2-micom with:
+
+```bash
+conda activate qiime2-2020.2
+pip install -U q2-micom
+```
+
+Similarly MICOM can be updated with:
+
+```bash
+conda activate qiime2-2020.2
+pip install -U q2-micom
+```
