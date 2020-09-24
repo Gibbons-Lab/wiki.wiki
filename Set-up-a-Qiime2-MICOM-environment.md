@@ -20,26 +20,26 @@ source ~/.bashrc
 
 ### Setup Qiime 2
 
-You will need a Qiime 2 environment with version `2020.2` or higher ([how to install Qiime 2](https://docs.qiime2.org/2020.2/install/native/#install-qiime-2-within-a-conda-environment)). 
+You will need a Qiime 2 environment with version `2020.6` or higher ([how to install Qiime 2](https://docs.qiime2.org/2020.8/install/native/#install-qiime-2-within-a-conda-environment)). 
 
 ```bash
-wget https://data.qiime2.org/distro/core/qiime2-2020.2-py36-linux-conda.yml
-conda env create -n qiime2-2020.2 --file qiime2-2020.2-py36-linux-conda.yml
+wget https://data.qiime2.org/distro/core/qiime2-2020.8-py36-linux-conda.yml
+conda env create -n qiime2-2020.8 --file qiime2-2020.8-py36-linux-conda.yml
 # OPTIONAL CLEANUP
-rm qiime2-2020.2-py36-linux-conda.yml
+rm qiime2-2020.8-py36-linux-conda.yml
 ```
 
 Once installed, activate your Qiime 2 environment:
 
 ```bash
-conda activate qiime2-2020.2
+conda activate qiime2-2020.8
 ```
 
 Install dependencies for `q2-micom` from conda:
 
 ```bash
 conda install -c conda-forge -c \
-    bioconda cobra umap-learn jinja2 loky pyarrow loguru tqdm jupyterlab
+    bioconda cobra jinja2 loguru tqdm jupyterlab
 ```
 
 Install `q2-micom` (this will install `MICOM` as well).
@@ -61,7 +61,7 @@ pip install /proj/gibbons/software/ibm/cplex/python/3.6/x86-64_linux
 Once after the first install and every time you update `q2-micom`, run the following:
 
 ```bash
-conda activate qiime2-2020.2  # or whatever you called your environment
+conda activate qiime2-2020.8  # or whatever you called your environment
 qiime dev refresh-cache
 ```
 
