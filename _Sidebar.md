@@ -1,4 +1,4 @@
-#Menu :hankey: :seedling: :earth_africa: 
+# Menu :hankey: :seedling: :earth_africa: 
 
 ## Computing
 - [Lab server FAQ]()
