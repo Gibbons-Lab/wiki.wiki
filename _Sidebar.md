@@ -1,0 +1,19 @@
+## Menu :hankey: :seedling: :earth_africa: 
+
+**Computing**
+- [Lab server FAQ](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
+- [Starting Jupyter Lab via VPN](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
+- :computer: **Setup and config**
+  - [New lab member setup]()
+  - [Setting up Arivale access on Python]()
+  - [Setting up Arivale access on R]()
+  - [Setting up Qiime2 and MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime2-MICOM-environment)
+
+**Wet lab**
+- [*ex vivo* material list](https://github.com/Gibbons-Lab/wiki/wiki/ex-vivo-material-list)
+- [anaerobic chamber]()
+- :microscope: **Protocols**:
+  - [cefoperazone HPLC in mouse feces and blood](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
+
+**Lab management**
+- [Slack channels]()
