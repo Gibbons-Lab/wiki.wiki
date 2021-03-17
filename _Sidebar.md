@@ -13,10 +13,10 @@
 - [Setting up Qiime2 and MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime2-MICOM-environment)
 
 ## :microscope: Wet Lab
-- [*ex vivo* material list](https://github.com/Gibbons-Lab/wiki/wiki/ex-vivo-material-list)
 - [anaerobic chamber]()
 
 ### Protocols
+  - [*ex vivo* material list](https://github.com/Gibbons-Lab/wiki/wiki/ex-vivo-material-list)
   - [cefoperazone HPLC in mouse feces and serum](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
 
 ## Lab Management
