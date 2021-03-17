@@ -16,7 +16,8 @@
 - [anaerobic chamber]()
 
 ### :microscope: Protocols
-  - [cefoperazone HPLC in mouse feces and blood](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
+  - [cefoperazone HPLC in mouse feces and serum](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
 
 ## Lab Management
+- [Manuals and Policies]()
 - [Slack channels]()
