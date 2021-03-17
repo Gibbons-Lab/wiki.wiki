@@ -1,7 +1,7 @@
 # Menu :hankey: :seedling: :earth_africa: 
 
 ## Computing
-- [Lab server FAQ]()
+- [Lab server FAQ](https://github.com/Gibbons-Lab/wiki/wiki/Lab-server-FAQ)
 - [Starting Jupyter Lab via VPN](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
 
 ### :computer: Setup and config
