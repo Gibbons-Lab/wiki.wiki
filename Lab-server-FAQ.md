@@ -4,6 +4,21 @@
 
 Our lab's server is called **moneta** and is a 20 core machine with 500GB of RAM. 
 
+### Where to find/put data on moneta
+
+You have a home directory with very limited space. However, everything relevant to the group should be put on `/proj/gibbons` which is a large and shared lab resource that receives regular backups. Here an overview of some general resources there:
+
+```
+/proj/gibbons 
+  > refs              # reference databases and artifacts
+  > software          # software relevant to the lab (commercial solvers, etc.)
+  > teaching          # training and reference materials
+  > ...               # various projects and related data
+  > 2025_my_project   # add your own (maybe start with the year for better sorting)
+```
+
+After a project is finished try to clean up large intermediate files (nextflow `work` directory for example) but always leave the raw data there. Please only edit files in directories you created or that were created/shared for you.
+
 ### How do I connect to moneta?
 
 You can only connect via ssh from the internal ISB network or when connected to the ISB VPN. The server is accessed via [SSH](https://en.wikipedia.org/wiki/SSH_(Secure_Shell)) which will be available when opening the Terminal on Mac, Windows or Linux.
