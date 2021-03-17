@@ -3,6 +3,7 @@
 ## Computing
 - [Lab server FAQ](https://github.com/Gibbons-Lab/wiki/wiki/Lab-server-FAQ)
 - [Starting Jupyter Lab via VPN](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
+- [Using Rstudio via VPN]()
 - [*legacy* - Arivale on dalek](https://github.com/Gibbons-Lab/wiki/wiki/Arivale)
 
 ### :computer: Setup and config
