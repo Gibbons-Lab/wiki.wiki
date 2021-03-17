@@ -1,20 +1,22 @@
-## Menu :hankey: :seedling: :earth_africa: 
+#Menu :hankey: :seedling: :earth_africa: 
 
-**Computing**
+## Computing
 - [Lab server FAQ]()
 - [Starting Jupyter Lab via VPN](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
-- :computer: **Setup and config**
-  - [New lab member setup]()
-  - [Setting up Arivale access on Python]()
-  - [Setting up Arivale access on R]()
-  - [Setting up Qiime2 and MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime2-MICOM-environment)
+
+### :computer: Setup and config
+- [New lab member setup]()
+- [Setting up Arivale access on Python]()
+- [Setting up Arivale access on R]()
+- [Setting up Qiime2 and MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime2-MICOM-environment)
 - [*legacy* - Arivale on dalek](https://github.com/Gibbons-Lab/wiki/wiki/Arivale)
 
-**Wet lab**
+## Wet Lab
 - [*ex vivo* material list](https://github.com/Gibbons-Lab/wiki/wiki/ex-vivo-material-list)
 - [anaerobic chamber]()
-- :microscope: **Protocols**:
+
+### :microscope: Protocols
   - [cefoperazone HPLC in mouse feces and blood](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
 
-**Lab management**
+## Lab Management
 - [Slack channels]()
