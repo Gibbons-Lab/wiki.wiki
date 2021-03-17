@@ -1,5 +1,9 @@
 # Menu :hankey: :seedling: :earth_africa: 
 
+## :scroll: Lab Management
+- [Manuals and Policies]()
+- [Slack channels]()
+
 ## :computer: Computing
 - [Lab server FAQ](https://github.com/Gibbons-Lab/wiki/wiki/Lab-server-FAQ)
 - [Starting Jupyter Lab via VPN](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
@@ -18,7 +22,3 @@
 ### Protocols
   - [*ex vivo* material list](https://github.com/Gibbons-Lab/wiki/wiki/ex-vivo-material-list)
   - [cefoperazone HPLC in mouse feces and serum](https://github.com/Gibbons-Lab/wiki/wiki/Antibiotics-protocols)
-
-## Lab Management
-- [Manuals and Policies]()
-- [Slack channels]()
