@@ -4,7 +4,7 @@
 
 Our lab's server is called **moneta** and is a 20 core machine with 500GB of RAM. 
 
-### Where to find/put data on moneta
+### Where to find/put data on moneta?
 
 You have a home directory with very limited space. However, everything relevant to the group should be put on `/proj/gibbons` which is a large and shared lab resource that receives regular backups. Here an overview of some general resources there:
 
