@@ -1,7 +1,7 @@
 # Menu :hankey: :seedling: :earth_africa: 
 
 ## :scroll: Lab Management
-- [Manuals and Policies]()
+- [Manuals and Policies](https://github.com/Gibbons-Lab/wiki/wiki/Manuals-and-Policies)
 - [Slack channels]()
 
 ## :computer: Computing
