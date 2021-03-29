@@ -8,7 +8,7 @@
 ## :computer: Computing
 - [Lab server FAQ](https://github.com/Gibbons-Lab/wiki/wiki/Lab-server-FAQ)
 - [Using Jupyter Lab](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
-- [Using Rstudio]()
+- [Using Rstudio](https://github.com/Gibbons-Lab/wiki/wiki/Rstudio)
 - [*legacy* - Arivale on dalek](https://github.com/Gibbons-Lab/wiki/wiki/Arivale)
 
 ### Setup and config
