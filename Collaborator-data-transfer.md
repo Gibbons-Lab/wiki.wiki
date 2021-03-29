@@ -1,4 +1,4 @@
-# :truck:  Data upload instructions for collaborators
+# :truck:  Data transfer instructions for collaborators
 
 Hi there :wave:, thanks so much for collaborating with the Gibbons Lab! We are excited to work with you and hope this document will help you and us to easily maneuver the common hurdles in getting started. In short, we will go through the following topics:
 
