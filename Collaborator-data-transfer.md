@@ -12,10 +12,10 @@ The Institute for Systems Biology requires that all data and material transfers 
 
 ## How to transfer data
 
-We provide an [AWS S3](https://aws.amazon.com/s3/) bucket where you can store or download data for collaborations. You will not need an AWS account for that and no cost will be generated for you. We apologize if that seems a bit overly complicated in some cases but the cool thing about this setup is that it will work for any amount of data, may it be a few hundred MB or several TB :nerd_face: 
+We provide an [AWS S3](https://aws.amazon.com/s3/) bucket where you can upload or download data for collaborations. You will not need an AWS account and you will not need to pay any costs for data transfer. This data transfer setup will work for any amount of data, be it a few hundred MBs or several TBs :nerd_face: 
 
 
-You will receive a file called `credentials` from us that sets up a private access profile you can use. This file should be treated as private and not be shared :detective: 
+You will receive a file called `credentials` from us that sets up a private access profile that you can use. This file should be treated as private and not be shared :detective: 
 
 To get started you can do the following:
 
@@ -102,10 +102,10 @@ This depends on the project but we usually receive sequencing files in the forma
 
 To make sense of the sample we usually also require a metadata file that maps individual samples to additional data (for instance BMI, age, anonymized patient ID, etc.). Only include [anonymized](https://en.wikipedia.org/wiki/Data_anonymization) information here. 
 
-This can be a tab-separated (`*.tsv`), comma-separated (`*.csv`), or - if not available otherwise - an excel sheet (however, no relevant information should be provided in formatting, e. g. cell colors, fonts, etc). 
+This can be a tab-separated (`*.tsv`), comma-separated (`*.csv`), or - if not available otherwise - an excel sheet (however, no relevant information should be provided in formatting, e.g. cell colors, fonts, etc). 
 
 ### Protocols
 
-For raw data we would love to get a short summary of the used protocol. This is important for preprocessing and later analysis.
+For raw data uploads, we would love to get a short summary of the wet-lab protocols used to generate these data. This is important for preprocessing and later analysis.
 
-For processed data we would optionally also love a short summary of the wet lab part, but we definitely require a summary of the computational processing steps (used software + arguments for each step). If you have a pipeline definition in Snakemake or Nextflow with a conda environment file or docker/singularity images we will :heart: it! 
+For processed data we would love a short summary of the wet-lab part, but we will definitely require a summary of the computational processing steps (used software + arguments for each step). If you have a pipeline definition in Snakemake or Nextflow with a conda environment file or docker/singularity images we will :heart: it! 
