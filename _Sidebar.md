@@ -2,7 +2,7 @@
 
 ## :scroll: Lab Management
 - [Manuals and Policies](https://github.com/Gibbons-Lab/wiki/wiki/Manuals-and-Policies)
-- [Slack channels]()
+- [Slack channels](https://github.com/Gibbons-Lab/wiki/wiki/Slack-channels)
 - [Collaborator data transfer instructions](https://github.com/Gibbons-Lab/wiki/wiki/Collaborator-data-transfer)
 
 ## :computer: Computing
