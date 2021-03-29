@@ -2,7 +2,7 @@
 
 ### Who, where, what?
 
-Our lab's server is called **moneta** and is a 20 core machine with 500GB of RAM. 
+Our lab's server is called **moneta** and is a 20 cores/40 threads machine with 500GB of RAM. 
 
 ### Where to find/put data on moneta?
 
