@@ -58,7 +58,7 @@ aws_secret_access_key = [random letters and strings]
 Check if everything worked:
 
 ```bash
-aws s3 --profile gibbons_collab s3://gibbons_sequencing
+aws s3 --profile gibbons_collab ls s3://gibbons-sequencing
 ```
 
 Which should give you:
@@ -73,14 +73,14 @@ Which should give you:
 You can now copy files to the bucket. Choose a descriptive project name to substitute `MY_PROJECT` with and copy the files:
 
 ```bash
-aws s3 --profile gibbons_collab cp --recursive /path/to/MY_PROJECT s3://gibbons_sequencing/MY_PROJECT
+aws s3 --profile gibbons_collab cp --recursive /path/to/MY_PROJECT s3://gibbons-sequencing/MY_PROJECT
 ```
 
 Or copy files from the bucket:
 
 
 ```bash
-aws s3 --profile gibbons_collab cp --recursive s3://gibbons_sequencing/MY_PROJECT/ /local/path/to/MY_PROJECT
+aws s3 --profile gibbons_collab cp --recursive s3://gibbons-sequencing/MY_PROJECT/ /local/path/to/MY_PROJECT
 ```
 
 Make sure to only download or upload files covered by the MTA.
