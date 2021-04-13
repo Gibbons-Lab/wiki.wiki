@@ -13,8 +13,8 @@
 
 ### Setup and config
 - [New lab member setup](https://github.com/Gibbons-Lab/wiki/wiki/New-member-setup)
-- [Setting up Arivale access on Python]()
-- [Setting up Arivale access on R]()
+- [Setting up Arivale access on Python](https://github.com/Gibbons-Lab/wiki/wiki/Arivale-on-Python)
+- [Setting up Arivale access on R](https://github.com/Gibbons-Lab/wiki/wiki/Arivale-on-R)
 - [Setting up Qiime2 and MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime2-MICOM-environment)
 
 ## :microscope: Wet Lab
