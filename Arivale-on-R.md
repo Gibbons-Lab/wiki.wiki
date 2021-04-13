@@ -9,10 +9,10 @@ remotes::install_local("/proj/gibbons/software/arivale-data-interface/Rpkg")
 
 There is unfortunately very little documentation but you only need two commands for the most part:
 
-*list_snapshot_content()*
+**list_snapshot_content()**<br>
 This will give you a list of all available data.
 
-*get_snapshot()*
+**get_snapshot()**<br>
 This will get you the data from a particular data group. For instance to get all blood chemistries:
 
 ```R
