@@ -7,3 +7,12 @@
 #### I only see the ISB website when going to https://moneta.systemsbiology.net
 
 Make sure you are connected via VPN. If you are, clear your browser cache, reopen your browser and use the URL again.
+
+### Weird package errors
+
+unfortunately, there are some old packages lying around in non-writable directories. To fix this update them all into your own library with something like this:
+
+```R
+install.packages("BiocManager")
+update.packages(ask=F, checkBuilt=T, repos=BiocManager::repositories())
+```
