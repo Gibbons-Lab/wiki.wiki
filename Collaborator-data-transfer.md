@@ -8,7 +8,7 @@ Hi there :wave:, thanks so much for collaborating with the Gibbons Lab! We are e
 
 ## ISB requirements for data sharing
 
-The Institute for Systems Biology requires that all data and material transfers are covered by a [material transfer agreement](https://en.wikipedia.org/wiki/Material_transfer_agreement). If you are *receiving data from us* our legal department will initiate this and we will pass the agreement to your administrative department. If *we are receiving data from you* this will have to be initiated by your institution and the MTA will be received by the ISB legal department.
+The Institute for Systems Biology requires that all unpublished data and material transfers are covered by a [material transfer agreement](https://en.wikipedia.org/wiki/Material_transfer_agreement). If you are *receiving data from us* our legal department will initiate this and we will pass the agreement to your administrative department. If *we are receiving data from you* this will have to be initiated by your institution and the MTA will be received by the ISB legal department.
 
 ## How to transfer data
 
