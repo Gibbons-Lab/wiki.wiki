@@ -1,19 +1,21 @@
-# Arivale
+# Arivale ISB Analytics images
 
-On the Arivale research machine you have access to 2 images:
+Contains the docker images and scripts to set up the analytics environment.
 
-**analytics2**
-The [Jupyter](https://jupyter.org) environment currently containing Python 2,
-Python 3 and R environments. Python 2 may be deprecated soon.
+Specifies the following 2 images:
 
-**analytics2-rstudio**
+**analytics2**<br>
+The [Jupyter](https://jupyter.org) environment currently containing
+Python 3 and R environments.
+
+**analytics2-rstudio**<br>
 An alternative [Rstudio](https://rstudio.org) environment which is leaner
 and probably more familiar for the R users.
 
 ### Contacts
 
-Hood-Price Lab: John Earls
-Gibbons Lab: Christian Diener
+- Hood Lab: Noa Rappaport
+- Gibbons Lab: Christian Diener
 
 ## How do I use it?
 
@@ -21,32 +23,20 @@ Gibbons Lab: Christian Diener
 
 In order to work with data from Arivale you will need the following:
 
-1. sign the Non-Disclosure Agreement for Arivale
-2. Get a SSH key and user account for the research server from John Earls
-3. Start a research docker container on the server for you
+1. Get a user account for the research server from Noa Rappaport
+2. Start a research docker container on the server for you
 
-Steps 3can be performed by almost any member of the Arivale research group
-so let us know if you would like help 😄
+Step 2 can be performed by almost any member of the Arivale research group
+so let us know if you would like help :)
 
-## Connecting to the server
+### Connecting to the server
 
 You need to connect via SSH. SSH is always available on Mac and Linux but you will
 need to install a client on Windows (for instance [Putty](https://www.putty.org/)).
 
-To connect to the Arivale server you *have to be in the internal ISB network*.
+To connect to the Arivale server you *have to be in the internal ISB network or connected via VPN*.
 
-Copy the SSH key you received to the `.ssh` directory in your home directory
-(`/Users/your_name` on Mac). Now you can connect with ssh by opening a Terminal
-and using:
-
-```bash
-ssh -i .ssh/YOUR_KEY USER@interactive01.hoodpriceanalytics.com
-```
-
-`YOUR_KEY` is the file you received (usually `*.arivale`) and `USER` is your username
-for the server.
-
-## Getting around the server
+### Getting around the server
 
 All analysis of Arivale data has to happen on the server. Data should never leave the
 server. How that works is that you will start a docker research container on the
@@ -75,10 +65,10 @@ First log in to the Arivale research server as described above.
 You can start your research environment using the `analytics2` script, which
 is used as summarized as following:
 
-```bash
-> analytics2
-usage: analytics2.py [-h] [--ports PORT_FILE]
-                     {start,stop,restart,logs,config} ...
+```
+> analytics2 -h
+usage: analytics2 [-h] [--ports PORT_FILE] [--version]
+                  {start,stop,restart,logs,config} ...
 
 Manage your analytics image.
 
@@ -86,6 +76,7 @@ optional arguments:
   -h, --help            show this help message and exit
   --ports PORT_FILE, -p PORT_FILE
                         a file mapping users to ports
+  --version, -v         show program's version number and exit
 
 subcommands:
   See `analytics2 CMD -h` for command specific help.
@@ -107,6 +98,7 @@ Thus in order to run a new environment use:
 In the same vein use `restart` or `stop` to restart or stop your environment.
 This will persist any files in the standard locations (`/notebooks` in the
 Jupyter environment and `/home/rstudio`, which is default in Rstudio).
+This will reset the installed software to the factory state.
 Note that **any files in non-standard locations will be lost this way**.
 So please make sure to backup/download all relevant files before restarting or
 stopping an environment.
@@ -115,7 +107,7 @@ stopping an environment.
 
 After starting your environment you can access it from within the
 ISB **internal** network with any browser using
-https://interactive01.hoodpriceanalytics.com:PORT , where `PORT` is the port
+https://dalek.systemsbiology.net:PORT , where `PORT` is the port
 assigned to you (ask us or use `analytics2 config` if you do not know your
 port). You may have to create a security exception for the self-signed
 SSL certificate. The password is `research1`.
@@ -129,7 +121,9 @@ configured and set up so please use those.
 **Installing software**
 
 *If you use a package/software regularly consider adding it to the environment
-permanently as described below.*
+permanently as described below in section "Requesting software to include".*
+
+For a non-permanent installation do the following:
 
 1. Open a terminal in the launcher
 2. Activate the environment you want to install to. for instance for Python 3
@@ -150,7 +144,7 @@ conda install tensorflow
 
 After starting your environment you can access it from within the
 ISB **internal** network with any browser using
-https://interactive01.hoodpriceanalytics.com:PORT , where `PORT` is the port
+https://dalek.systemsbiology.net:PORT , where `PORT` is the port
 assigned to you (ask us or use `analytics2 config` if you do not know your
 port). You may have to create a security exception for the self-signed
 SSL certificate. The password is `USERandarivale` where `USER` is your username
@@ -163,7 +157,7 @@ be persisted after deleting the container.
 
 Use `Tools > Install Packages...`.
 
-## Observing resource usages
+### Observing resource usages
 
 All containers are managed by [docker](https://docker.com), which you can use
 to inspect them. For instance to see which containers are running use:
@@ -188,12 +182,11 @@ You can exit the resource view with `Ctrl-C`.
 
 If you use a particular package/software regularly it may be a good idea
 to include it by default as this aids reproducibility. To do so, first request
-read access to the Github repository. You can then request new software
-by a [Pull Request](https://help.github.com/articles/creating-a-pull-request/)
+read access to the [Github repository](https://github.com/gibbons-lab/arivale_docker).
+You can then request new software by a [Pull Request](https://help.github.com/articles/creating-a-pull-request/)
 to either of the following files:
 
-- `python2.yml`: packages for Python 2
-- `python3.yml`: packages for Python 3
+- `python3.yml`: Packages for Python 3
 - `r.yml`: Packages for R in Jupyter
 - `rstudio/packages.txt`: packages for Rstudio
 
@@ -242,5 +235,5 @@ bumpversion {major,minor,patch}
 
 on a clean git branch.
 
-To build the images just run make which will build both images and tag them
-automatically.
+To build the images just run `make` which will download updated base images build both images and tag them
+automatically with a date-based versioning (YY.MM).
