@@ -1,8 +1,6 @@
-# Arivale ISB Analytics images
+# Arivale ISB Analytics images on Dalek
 
-Contains the docker images and scripts to set up the analytics environment.
-
-Specifies the following 2 images:
+Dalek come configured with an analytics docker setup that provides the following two images:
 
 **analytics2**<br>
 The [Jupyter](https://jupyter.org) environment currently containing
