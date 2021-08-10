@@ -140,6 +140,12 @@ conda install tensorflow
 
 ### Using the Rstudio environment
 
+Start your environment using the `--rstudio` flag. For instance by using
+
+```bash
+analytics2 --rstudio start
+```
+
 After starting your environment you can access it from within the
 ISB **internal** network with any browser using
 https://dalek.systemsbiology.net:PORT , where `PORT` is the port
