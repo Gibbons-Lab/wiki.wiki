@@ -8,11 +8,7 @@
 
 Make sure you are connected via VPN. If you are, clear your browser cache, reopen your browser and use the URL again.
 
-### Weird package errors
+### Errors on import regarding missing libaries (can't load *.so)
 
-unfortunately, there are some old packages lying around in non-writable directories. To fix this update them all into your own library with something like this:
-
-```R
-install.packages("BiocManager")
-update.packages(ask=F, checkBuilt=T, repos=BiocManager::repositories())
-```
+This may happen if the underlying operating of the server was updated. You can reinstall all currently installed R packages by runnning
+`/proj/gibbons/software/bootstrap_r_packages.sh` in the terminal. This may take a while and will not cover packages installed via Github or non-standard repositories.
