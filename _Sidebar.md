@@ -16,7 +16,7 @@
 - [Setting up Arivale access on Python](https://github.com/Gibbons-Lab/wiki/wiki/Arivale-on-Python)
 - [Setting up Arivale access on R](https://github.com/Gibbons-Lab/wiki/wiki/Arivale-on-R)
 - [Setting up MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-MICOM-environment-on-moneta)
-- [Setting up Qiime2 and MICOM](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime2-MICOM-environment)
+- [Setting up Qiime 2](https://github.com/Gibbons-Lab/wiki/wiki/Set-up-a-Qiime-2-environment)
 
 ## :microscope: Wet Lab
 - [anaerobic chamber]()
