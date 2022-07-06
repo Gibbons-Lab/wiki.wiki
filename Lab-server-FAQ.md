@@ -41,3 +41,7 @@ Within ISB most data is stored on dedicated file servers and accessed over the n
 If you want even faster file access you can also use the [in-memory filesystem](https://en.wikipedia.org/wiki/Tmpfs). This will store files in RAM which gives extremely fast I/O but will consume the used space in RAM. Thus, if you store 100GB of data on the RAM disk you will have 100GB less of RAM available for your workflow. To store data in the RAM disk simply write to `/dev/shm`. Please, remove all data from the RAM disk as quickly as possible after use. 
 
 If you use `/tmp` or `/dev/shm` please remove data from those locations in a timely manner. Long term storage should still happen in `/proj/gibbons` only as this has fail backs and a backup system set up. *All of the data on `/tmp` and `/dev/shm` will be lost when the server reboots.*
+
+### How do I change my password
+
+You can change your password for moneta (and all other linux machines at ISB) by running the `yppasswd` command while logged in.
