@@ -9,8 +9,8 @@ The steps here are very similar to the ones from the [official tutorial](https:/
 You will need a Qiime 2 environment with version `2020.6` or higher ([how to install Qiime 2](https://docs.qiime2.org/2020.8/install/native/#install-qiime-2-within-a-conda-environment)). 
 
 ```bash
-wget https://data.qiime2.org/distro/core/qiime2-2021.2-py36-linux-conda.yml
-conda env create -n qiime2-2020.8 --file qiime2-2021.2-py36-linux-conda.yml
+wget https://data.qiime2.org/distro/core/qiime2-2022.8-py38-linux-conda.yml
+conda env create -n qiime2-2020.8 --file qiime2-2022.8-py38-linux-conda.yml
 # OPTIONAL CLEANUP
 rm qiime2-*-linux-conda.yml
 ```
@@ -18,20 +18,18 @@ rm qiime2-*-linux-conda.yml
 Once installed, activate your Qiime 2 environment:
 
 ```bash
-conda activate qiime2-2021.2
+conda activate qiime2-2022.8
 ```
+
+## Setting up the MICOM Qiime2 plugin
 
 Install dependencies for `q2-micom` from conda:
 
 ```bash
-conda install -c conda-forge -c \
-    conda-forge cobra jinja2 scikit-learn jupyterlab
-```
-
-Install `q2-micom` (this will install `MICOM` as well).
-
-```bash
-pip install q2-micom
+wget https://raw.githubusercontent.com/micom-dev/q2-micom/main/q2-micom.yml
+conda env update -n qiime2-2022.8 -f q2-micom.yml
+# OPTIONAL CLEANUP
+rm q2-micom.yml
 ```
 
 ### Install CPLEX
@@ -39,7 +37,7 @@ pip install q2-micom
 Now install the CPLEX python package:
 
 ```bash
-pip install /proj/gibbons/software/ibm/cplex/python/3.6/x86-64_linux
+pip install /proj/gibbons/software/ibm/cplex/python/3.8/x86-64_linux
 ```
 
 ### Finish your installation
@@ -47,7 +45,7 @@ pip install /proj/gibbons/software/ibm/cplex/python/3.6/x86-64_linux
 Once after the first install and every time you update `q2-micom`, run the following:
 
 ```bash
-conda activate qiime2-2021.2  # or whatever you called your environment
+conda activate qiime2-2022.8  # or whatever you called your environment
 qiime dev refresh-cache
 ```
 
@@ -79,16 +77,9 @@ You can now run everything listed in the [official tutorial](https://github.com/
 
 ## Updating q2-micom or MICOM
 
-You can update q2-micom with:
+You can update q2-micom and MICOM with:
 
 ```bash
-conda activate qiime2-2021.2
-pip install -U q2-micom
-```
-
-Similarly MICOM can be updated with:
-
-```bash
-conda activate qiime2-2021.2
-pip install -U q2-micom
+conda activate qiime2-2022.8
+pip install -U q2-micom micom
 ```
