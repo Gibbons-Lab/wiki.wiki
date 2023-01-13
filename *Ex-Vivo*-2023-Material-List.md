@@ -21,7 +21,7 @@ ICN10175083
 [Link](https://www.thomassci.com/Chemicals/Reagent-M/_/SIGMA-Mucin-from-porcine-stomach-Type-II?q=porcine%20mucin)
 C911K38
 ### Porcine Bile Extract
-[Link](https://www.fishersci.com/shop/products/bile-extract-porcine/501781185#?keyword=porcine%20bile%20extract)
+[Link](https://www.leebio.com/product/4915/mucin-porcine-gastric-mucosa-435-11)
 50-178-1185
 ### Cholesterol 
 [Link](https://www.fishersci.com/shop/products/cholesterol-95-1/AAA1147030#?keyword=cholesterol)
