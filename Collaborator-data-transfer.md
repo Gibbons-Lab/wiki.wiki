@@ -58,14 +58,14 @@ aws_secret_access_key = [random letters and strings]
 Check if everything worked:
 
 ```bash
-aws s3 --profile gibbons_collab ls s3://gibbons-sequencing
+aws s3 --profile gibbons_collab ls s3://gibbons-data-transfer
 ```
 
 Which should give you:
 
 ```bash
 ...
-2020-03-05 12:15:35         12 if_you_see_this_it_worked
+2024-04-23 09:05:03          0 if_you_see_this_it_worked
 ``` 
 
 ### Copy files
