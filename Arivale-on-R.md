@@ -4,7 +4,7 @@ In R there you only need to install the Arivale Data Interface which can be done
 
 ```R
 install.packages("remotes")
-remotes::install_local("/proj/gibbons/software/arivale-data-interface/Rpkg")
+remotes::install_local("/proj/gibbons/software/arivale-data-interface/Rpkg/arivale.data.interface")
 ```
 
 There is unfortunately very little documentation but you only need two commands for the most part:
