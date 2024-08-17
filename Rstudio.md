@@ -13,4 +13,8 @@ Make sure you are connected via VPN. If you are, clear your browser cache, reope
 This may happen if the underlying operating of the server was updated. You can reinstall all currently installed R packages by runnning
 `/proj/gibbons/software/bootstrap_r_packages.sh` in the terminal. This may take a while and will not cover packages installed via Github or non-standard repositories.
 
-Note from Alyssa: this shell script no longer works because what was formerly in '/proj/gibbons/software/arivale-data-interface/Rpkg' got moved to '/proj/gibbons/software/arivale-data-interface/Rpkg/arivale.data.interface'. I'll try to fix this later, but if you need to update R packages, you can open up the shell script and copy the commands, then run them in your R terminal, fixing the path on the last one.
+### Some notes from Alyssa (August 2024): the above shell script no longer works because what was formerly in `/proj/gibbons/software/arivale-data-interface/Rpkg` got moved to `/proj/gibbons/software/arivale-data-interface/Rpkg/arivale.data.interface`. I'll try to fix this later, but if you need to update R packages, you can open up the shell script and copy the commands, then run them in your R terminal, fixing the path on the last one.
+
+Fixing that also did not fix my issues installing packages like dplyr and radEmu. This was apparently because hidden "locked folders" from failed package installations were interfering. I was able to fix the problem by adding arguments to install:
+
+`install.packages("Rcpp", dependencies = TRUE, INSTALL_opts = '--no-lock')`
