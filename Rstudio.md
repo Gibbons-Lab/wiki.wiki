@@ -12,3 +12,5 @@ Make sure you are connected via VPN. If you are, clear your browser cache, reope
 
 This may happen if the underlying operating of the server was updated. You can reinstall all currently installed R packages by runnning
 `/proj/gibbons/software/bootstrap_r_packages.sh` in the terminal. This may take a while and will not cover packages installed via Github or non-standard repositories.
+
+Note from Alyssa: this shell script no longer works because what was formerly in '/proj/gibbons/software/arivale-data-interface/Rpkg' got moved to '/proj/gibbons/software/arivale-data-interface/Rpkg/arivale.data.interface'. I'll try to fix this later, but if you need to update R packages, you can open up the shell script and copy the commands, then run them in your R terminal, fixing the path on the last one.
