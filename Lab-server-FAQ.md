@@ -42,6 +42,14 @@ If you want even faster file access you can also use the [in-memory filesystem](
 
 If you use `/tmp` or `/dev/shm` please remove data from those locations in a timely manner. Long term storage should still happen in `/proj/gibbons` only as this has fail backs and a backup system set up. *All of the data on `/tmp` and `/dev/shm` will be lost when the server reboots.*
 
-### How do I change my password
+### How do I change my password?
 
 You can change your password for moneta (and all other linux machines at ISB) by running the `yppasswd` command while logged in.
+
+### No space left in your users directory
+This may be the case if you receive the following errors:
+* R: Could not connect to the R session on Rstudio Server. Error occurred during transmission (6)
+* Jupyter: OSError: [Errno 28] No space left on device
+Solution:
+Use `du -h --max-depth=1` to assess size of directories and progressively cd into the largest one to find the culprit. It may be environments in your miniconda library or temporary files within Rstudio sessions. 
+
