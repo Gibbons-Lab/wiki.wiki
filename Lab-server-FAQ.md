@@ -50,6 +50,7 @@ You can change your password for moneta (and all other linux machines at ISB) by
 This may be the case if you receive the following errors:
 * R: Could not connect to the R session on Rstudio Server. Error occurred during transmission (6)
 * Jupyter: OSError: [Errno 28] No space left on device <br>
+
 Solution:
 Use `du -h --max-depth=1` to assess size of directories and progressively cd into the largest one to find the culprit. It may be environments in your miniconda library or temporary files within Rstudio sessions. 
 
