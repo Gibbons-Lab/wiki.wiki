@@ -10,6 +10,7 @@
 - [Using Jupyter Lab](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
 - [Using Rstudio](https://github.com/Gibbons-Lab/wiki/wiki/Rstudio)
 - [*legacy* - Arivale on dalek](https://github.com/Gibbons-Lab/wiki/wiki/Arivale)
+- [Using Git on moneta](https://github.com/Gibbons-Lab/wiki/wiki/Using-Git-on-moneta)
 
 ### Setup and config
 - [New lab member setup](https://github.com/Gibbons-Lab/wiki/wiki/New-member-setup)
