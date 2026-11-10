@@ -48,18 +48,10 @@ screen
 Or resume a previous session.
 
 ```bash
-screen -r <id>
+screen -r <screen_id>
 ```
 
-Then run the commands to launch Jupyter. 
-
-```bash
-cd /proj/gibbons
-conda activate my_env
-jupyter lab --config=/proj/gibbons/software/config.py --port=80XX
-```
-
-Here we also navigate to specific working directory and activate a specific conda environment to run Jupyter in, which are not necessary but may be helpful. 
+Then run the commands to launch Jupyter. Detach from the screen by pressing ctrl+A followed by ctrl+D
 
 **4. Stop the jupyter server**
 
@@ -69,16 +61,10 @@ If you started the jupyter server with `nohup` and would like to manually kill i
 killall jupyter
 ```
 
-To kill a specific screen first get id. 
+To kill a specific screen 
 
 ```bash
-screen -r 
-```
-
-Then kill it. 
-
-```bash
-kill <id>
+kill <screen_id>
 ```
 **5. Kill slurm job**
 
