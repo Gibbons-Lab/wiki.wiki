@@ -40,27 +40,27 @@ If you started the jupyter server with `nohup` and would like to manually kill i
 killall jupyter
 ``` 
 
-To use Jupyter with slurm as a few additional steps are required before launching 
+To use Jupyter with slurm as a few additional steps are required before launching: 
 
 **1. Log into the slurm server **
 ```bash
 ssh username@slurm-24
 ```
 
-**2. Dynamically allocate the resources you think you may need
+**2. Dynamically allocate the resources you think you may need**
 ```bash
 salloc --time=01:00:00 --cpus-per-task=2 --mem=7G --partition=moneta
 ``` 
 
 Here we specify that we want to use 2 cpus on moneta with 7G of memory for 1 hr  
 
-**3. Activate the resource environment you have created   
+**3. Activate the resource environment you have created**   
 
 ```bash
 srun --pty bash
 ```
 
-**3. Launch Jupyter! **
+**3. Launch Jupyter!**
 
 ```bash
 cd /proj/gibbons
