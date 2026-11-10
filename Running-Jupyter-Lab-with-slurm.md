@@ -49,13 +49,15 @@ killall jupyter
 
 **5. Kill slurm job**
 
-get the ID associated with your salloc job
+If you want to stop your slurm allocation before the specified time you can do so with job ID
+
+To get the ID associated with your salloc job
 
 ```bash
 squeue -u $USER
 ```
 
-cancel the job
+Use the ID to cancel the job
 ```bash
 scancel <jobid>
 ``` 
