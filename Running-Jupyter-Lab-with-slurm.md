@@ -19,7 +19,7 @@ Here we specify that we want to use 2 cpus on moneta with 7G of memory for 1 hr.
 srun --pty bash
 ```
 
-**3. Launch Jupyter!**
+**4. Launch Jupyter!**
 
 ```bash
 jupyter lab --config=/proj/gibbons/software/config.py --port=80XX
