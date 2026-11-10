@@ -1,5 +1,5 @@
 
-To use [jupyter lab](https://jupyterlab.readthedocs.io) with slurm a few additional steps are required before launching: 
+To use [jupyter lab](https://jupyterlab.readthedocs.io) with slurm a few additional steps are required before launching as described in [Running Jupyter Lab](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab): 
 
 **1. Log into the slurm server**
 ```bash
