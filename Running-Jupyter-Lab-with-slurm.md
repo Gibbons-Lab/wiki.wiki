@@ -39,6 +39,7 @@ less jupyter.log
 
 You can exit by pressing `q`.
 
+
 **4. Stop the jupyter server**
 
 If you started the jupyter server with `nohup` and would like to manually kill it you can use:
@@ -46,6 +47,7 @@ If you started the jupyter server with `nohup` and would like to manually kill i
 ```bash
 killall jupyter
 ```
+
 
 **5. Kill slurm job**
 
