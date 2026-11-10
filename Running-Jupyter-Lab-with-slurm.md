@@ -22,11 +22,40 @@ srun --pty bash
 **3. Launch Jupyter!**
 
 ```bash
-cd /proj/gibbons
-conda activate your_env
 jupyter lab --config=/proj/gibbons/software/config.py --port=80XX
 ```
 
-Here we also navigate to a specific working directory and activate a conda environment to run Jupyter in, which is not necessary to launch but may be helpful.  
+Your Jupyter session will end after the time specified and require you to repeat these steps to relaunch. Closing the terminal will also cause you to lose connection so you may want to run Jupyter with nohub as noted in [Running Jupyter Lab](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab). You can also use screen or tmux if preferred. 
 
-Your Jupyter session will end after the time specified and require you to repeat these steps to relaunch. You may want to run these commands in screen or tmux so that you can safely close your terminal session. 
+```bash
+nohup jupyter lab --config=/proj/gibbons/software/config.py --port=80XX > jupyter.log
+```
+
+Look at `jupyter.log` to get the login link and/or password.
+
+```bash
+less jupyter.log
+```
+
+You can exit by pressing `q`.
+
+**4. Stop the jupyter server**
+
+If you started the jupyter server with `nohup` and would like to manually kill it you can use:
+
+```bash
+killall jupyter
+```
+
+**5. Kill slurm job**
+
+get the ID associated with your salloc job
+
+```bash
+squeue -u $USER
+```
+
+cancel the job
+```bash
+scancel <jobid>
+``` 
