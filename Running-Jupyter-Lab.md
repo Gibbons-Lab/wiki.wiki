@@ -42,7 +42,7 @@ killall jupyter
 
 To use Jupyter with slurm as a few additional steps are required before launching: 
 
-**1. Log into the slurm server **
+**1. Log into the slurm server**
 ```bash
 ssh username@slurm-24
 ```
