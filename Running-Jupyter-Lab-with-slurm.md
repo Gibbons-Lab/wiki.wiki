@@ -49,7 +49,7 @@ killall jupyter
 
 **5. Kill slurm job**
 
-If you want to stop your slurm allocation before the specified time you can do so with job ID
+If you want to stop your slurm allocation before the specified time you can do so with the job ID
 
 To get the ID associated with your salloc job
 
