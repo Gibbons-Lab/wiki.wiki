@@ -8,9 +8,11 @@
 ## :computer: Computing
 - [Lab server FAQ](https://github.com/Gibbons-Lab/wiki/wiki/Lab-server-FAQ)
 - [Using Jupyter Lab](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab)
+- [Using Jupyter Lab with slurm](https://github.com/Gibbons-Lab/wiki/wiki/Running-Jupyter-Lab-with-slurm)
 - [Using Rstudio](https://github.com/Gibbons-Lab/wiki/wiki/Rstudio)
 - [*legacy* - Arivale on dalek](https://github.com/Gibbons-Lab/wiki/wiki/Arivale)
 - [Using Git on moneta](https://github.com/Gibbons-Lab/wiki/wiki/Using-Git-on-moneta)
+
 
 ### Setup and config
 - [New lab member setup](https://github.com/Gibbons-Lab/wiki/wiki/New-member-setup)
