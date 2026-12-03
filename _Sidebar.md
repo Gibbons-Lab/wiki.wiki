@@ -12,6 +12,7 @@
 - [Using Rstudio](https://github.com/Gibbons-Lab/wiki/wiki/Rstudio)
 - [*legacy* - Arivale on dalek](https://github.com/Gibbons-Lab/wiki/wiki/Arivale)
 - [Using Git on moneta](https://github.com/Gibbons-Lab/wiki/wiki/Using-Git-on-moneta)
+- [Running nextflow pipeline with slurm](https://github.com/Gibbons-Lab/wiki/wiki/Running-nextflow-pipelines-with-slurm) 
 
 
 ### Setup and config
