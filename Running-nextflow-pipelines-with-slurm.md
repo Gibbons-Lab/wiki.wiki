@@ -121,14 +121,12 @@ salloc --time=7-00:00:00 --cpus-per-task=2 --mem=8G --partition=moneta
 srun --pty bash
 ```
 
-Then run the same launcher script, with the live display switched on.
+Then activate your conda environment and run nextflow as you normally would.
 
 ```bash
-NXF_ANSI_LOG=true bash run_nextflow_slurm.sh -e /path/to/conda_env -q moneta,active \
-       -- --data_dir /proj/gibbons/<your_project>/data --max_jobs 4
+conda activate <env>
+nextflow run main.nf -profile slurm -resume --queue moneta,active --max_jobs 4 
 ```
-
-Use the launcher rather than typing `nextflow run` yourself. It activates your conda environment and makes sure `conda` can be found by the jobs it submits. If you do want to run Nextflow by hand, activate the environment first (`conda activate <env>`) and leave out `--conda_env`, and add `--queue moneta,active --max_jobs 4`, because jobs inherit your activated environment.
 
 Detach from the screen by pressing ctrl+A followed by ctrl+D. The pipeline keeps running. To check on it later, log into the same server and list or resume your sessions.
 
